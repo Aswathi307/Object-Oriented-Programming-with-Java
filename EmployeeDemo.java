@@ -43,6 +43,7 @@ System.out.println("Before Salary Raise:");
 emp1.display();
 System.out.println();
 emp2.display();
+  //show how much % salary raise
 emp1.raiseSalary(10); // 10% raise
 emp2.raiseSalary(5); // 5% raise
 System.out.println("\nAfter Salary Raise:");
